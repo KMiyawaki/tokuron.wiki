@@ -22,18 +22,18 @@ roslaunch turtlebot_stage turtlebot_in_stage.launch
 
 * Stage が生成したシミュレーションの世界
 
-![Screenshot from 2018-08-29 09-26-01.png](wiki/images/2188994898-Screenshot%20from%202018-08-29%2009-26-01.png)
+![Screenshot from 2018-08-29 09-26-01.png](images/2188994898-Screenshot%20from%202018-08-29%2009-26-01.png)
 
 * RViz （**重要**）
     * ROS のシステムで頻繁に使用する可視化ソフト。
     * 今回のサンプルではあらかじめ取得されている地図上にロボットが置かれている様子が表示されている。
 
-![Screenshot from 2018-08-29 09-30-47.png](wiki/images/3409191766-Screenshot%20from%202018-08-29%2009-30-47.png)
+![Screenshot from 2018-08-29 09-30-47.png](images/3409191766-Screenshot%20from%202018-08-29%2009-30-47.png)
 
 * Joint State Publisher
     * GUI 上でロボットの関節角を設定するソフト。特に使用しない。
 
-![Screenshot from 2018-08-29 09-30-25.png](wiki/images/963433937-Screenshot%20from%202018-08-29%2009-30-25.png)
+![Screenshot from 2018-08-29 09-30-25.png](images/963433937-Screenshot%20from%202018-08-29%2009-30-25.png)
 
 ## ロボットのナビゲーション
 
@@ -51,17 +51,17 @@ roslaunch turtlebot_stage turtlebot_in_stage.launch
     * このシミュレーションではもともとロボットの自己位置推定が完了した状態で始まっているので、推定の効果が分かりにくいかもしれない。
     * しかし、実際のロボットは電源投入時に地図のどこに置かれたかはわからないため、自己位置推定は必須である。
 
-![Screenshot from 2018-08-29 10-07-25.png](wiki/images/3907804794-Screenshot%20from%202018-08-29%2010-07-25.png)
+![Screenshot from 2018-08-29 10-07-25.png](images/3907804794-Screenshot%20from%202018-08-29%2010-07-25.png)
 
 ### ナビゲーションゴールの指定
 
 * RViz 上で`2D Nav Goal`ボタンをクリックし、ゴール地点でロボットを向かせたい方向に向けて左ドラッグして離す。
 
-![Screenshot from 2018-08-29 10-15-24.png](wiki/images/209347187-Screenshot%20from%202018-08-29%2010-15-24.png)
+![Screenshot from 2018-08-29 10-15-24.png](images/209347187-Screenshot%20from%202018-08-29%2010-15-24.png)
 
 * 経路が計算され、ナビゲーションが始まる。ゴールに到着し、指定された方向を向くと終了する。
 
-![Screenshot from 2018-08-29 10-15-30.png](wiki/images/2920154783-Screenshot%20from%202018-08-29%2010-15-30.png)
+![Screenshot from 2018-08-29 10-15-30.png](images/2920154783-Screenshot%20from%202018-08-29%2010-15-30.png)
 
 ## 参考文献
 
