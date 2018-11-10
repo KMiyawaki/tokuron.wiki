@@ -69,4 +69,4 @@ roslaunch turtlebot_stage turtlebot_in_stage.launch
 
 ---
 
-[actuator/Home](Home)
+[Home](Home)
