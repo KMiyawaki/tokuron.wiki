@@ -4,7 +4,7 @@
 
 IM 宮脇
 
-[actuator/Home](Home)
+[Home](Home)
 
 ---
 
