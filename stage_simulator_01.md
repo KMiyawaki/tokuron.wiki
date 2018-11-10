@@ -1,8 +1,6 @@
-# Stage Simulator (1)
+# Stage Simulator
 
 2次元平面上を動くロボットのシミュレーション
-
-IM 宮脇
 
 [Home](Home)
 

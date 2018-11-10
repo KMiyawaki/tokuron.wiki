@@ -1,6 +1,4 @@
-# Stage Simulator と ROS(1)
-
-IM 宮脇
+# Stage Simulator と ROS
 
 [Home](Home)
 
