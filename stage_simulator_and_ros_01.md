@@ -2,7 +2,7 @@
 
 IM 宮脇
 
-[actuator/Home](Home)
+[Home](Home)
 
 ---
 
@@ -19,7 +19,7 @@ roslaunch stage.launch
 
 * GUI のシミュレーション画面が起動するはず。
 * 別ターミナルで`rostopic list`コマンドを実行してみる。
-* 実行結果
+    * 実行結果
 
 ```shell
 /base_pose_ground_truth
@@ -84,4 +84,4 @@ roslaunch navigation.launch
 
 ---
 
-[actuator/Home](Home)
+[Home](Home)
